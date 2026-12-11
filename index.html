@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070b18">
+  <meta name="description" content="RealShift AI — a consent-first workspace for real-time appearance and voice transformation.">
+  <title>RealShift AI — Transform responsibly</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="RealShift AI home"><span class="brand-mark">R</span><span>realshift<span class="brand-ai">.ai</span></span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#platform">Platform</a><a href="#studio">Studio</a><a href="#trust">Trust & safety</a>
+    </nav>
+    <div class="top-actions">
+      <button class="btn btn-quiet" data-open-auth="login">Log in</button>
+      <button class="btn btn-primary btn-small" data-open-auth="signup">Create account <span aria-hidden="true">↗</span></button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse-dot"></span> THE REAL-TIME CREATIVE WORKSPACE</div>
+        <h1>Your presence.<br><span class="gradient-text">Reimagined responsibly.</span></h1>
+        <p class="hero-lede">A focused workspace for exploring real-time appearance and voice transformation—with consent, clarity and control built in.</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary btn-large" data-open-auth="signup">Get started <span>↗</span></button>
+          <a class="btn btn-outline btn-large" href="#platform">Explore the platform</a>
+        </div>
+        <div class="hero-proof"><span class="proof-icon">✦</span><span>Built around permission, privacy and transparent controls.</span></div>
+      </div>
+      <div class="hero-art" aria-label="Abstract RealShift AI interface preview">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="art-panel">
+          <div class="art-panel-top"><span class="window-dots"><i></i><i></i><i></i></span><span class="panel-label">REALSHIFT / WORKSPACE</span><span class="panel-live">PREVIEW</span></div>
+          <div class="art-visual">
+            <div class="scan-ring"></div><div class="scan-core"><span>R</span></div>
+            <div class="scan-line"></div>
+            <div class="float-tag tag-left"><span class="tag-icon">◈</span><span><b>Visual studio</b><small>Workspace preview</small></span></div>
+            <div class="float-tag tag-right"><span class="tag-icon blue">∿</span><span><b>Voice tools</b><small>Planned integration</small></span></div>
+          </div>
+          <div class="art-footer"><span>CREATIVE CONTROL</span><span class="footer-bars"><i></i><i></i><i></i><i></i><i></i><i></i></span><span>01 / 03</span></div>
+        </div>
+        <div class="hero-caption">A new kind of creative control.</div>
+      </div>
+    </section>
+
+    <section class="metrics section-wrap">
+      <div><strong>01</strong><span>One connected workspace</span></div>
+      <div><strong>02</strong><span>Consent-first by design</span></div>
+      <div><strong>03</strong><span>Built for web and desktop evolution</span></div>
+    </section>
+
+    <section class="section-wrap platform-section" id="platform">
+      <div class="section-heading">
+        <div><div class="eyebrow">THE PLATFORM</div><h2>Everything in one<br><span class="gradient-text">creative workspace.</span></h2></div>
+        <p>RealShift brings the key parts of a transformation workflow into one organised experience. Tools that require specialist AI processing are clearly marked until connected and tested.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card feature-large"><div class="feature-top"><span class="feature-symbol">◉</span><span class="status-pill planned">AI engine planned</span></div><h3>Visual transformation</h3><p>Explore face and appearance workflows with a focus on natural movement, clear consent and user-controlled source media.</p><div class="feature-lines"><i></i><i></i><i></i></div></article>
+        <article class="feature-card"><div class="feature-top"><span class="feature-symbol">∿</span><span class="status-pill planned">AI engine planned</span></div><h3>Voice transformation</h3><p>A dedicated space for voice tools and audio workflow controls.</p></article>
+        <article class="feature-card"><div class="feature-top"><span class="feature-symbol">▣</span><span class="status-pill ready">Workspace UI</span></div><h3>Live studio</h3><p>Preview camera and microphone access before connecting any processing engine.</p></article>
+        <article class="feature-card"><div class="feature-top"><span class="feature-symbol">⌘</span><span class="status-pill planned">Roadmap</span></div><h3>Desktop companion</h3><p>A future companion app is required for virtual camera and microphone routing into supported calling apps.</p></article>
+      </div>
+    </section>
+
+    <section class="studio-band" id="studio">
+      <div class="section-wrap studio-inner">
+        <div><div class="eyebrow">YOUR PRIVATE WORKSPACE</div><h2>Step into the<br><span class="gradient-text">RealShift studio.</span></h2><p>Sign in to open your account workspace, check device permissions and follow the development of connected tools.</p><button class="btn btn-primary btn-large" data-open-auth="signup">Create your workspace ↗</button></div>
+        <div class="studio-preview"><div class="preview-head"><span>STUDIO OVERVIEW</span><span class="preview-status"><i></i> READY</span></div><div class="preview-screen"><div class="preview-center"><div class="preview-aperture">R</div><b>Your studio, your control.</b><small>Camera preview becomes available after sign-in.</small></div></div><div class="preview-controls"><span>VISUAL</span><span>AUDIO</span><span>SETTINGS</span></div></div>
+      </div>
+    </section>
+
+    <section class="trust-section section-wrap" id="trust">
+      <div class="trust-icon">◇</div><div><div class="eyebrow">TRUST IS PART OF THE PRODUCT</div><h2>Powerful tools need<br><span class="gradient-text">responsible boundaries.</span></h2><p>Use only your own face and voice, or media you have explicit permission to use. RealShift must not be used to impersonate people, mislead others or create non-consensual content. Processing and integrations will be disclosed as they become available.</p></div>
+    </section>
+  </main>
+
+  <footer class="footer section-wrap"><a class="brand" href="#home"><span class="brand-mark">R</span><span>realshift<span class="brand-ai">.ai</span></span></a><span>© 2026 RealShift AI. Built with consent and clarity.</span><a href="#trust">Trust & safety ↑</a></footer>
+
+  <div class="modal-backdrop" id="authModal" hidden>
+    <section class="auth-modal" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+      <button class="modal-close" id="closeAuth" aria-label="Close">×</button>
+      <div class="auth-brand"><span class="brand-mark">R</span><span>realshift<span class="brand-ai">.ai</span></span></div>
+      <div class="eyebrow">YOUR PRIVATE WORKSPACE</div>
+      <h2 id="authTitle">Create your account</h2>
+      <p class="auth-intro">Sign up to access your RealShift workspace.</p>
+      <div class="auth-switch"><button class="active" id="signupTab" type="button">Create account</button><button id="loginTab" type="button">Log in</button></div>
+      <form id="signupForm">
+        <label for="signupName">Display name</label><input id="signupName" name="name" autocomplete="name" placeholder="Your name" maxlength="60" required>
+        <label for="signupEmail">Email address</label><input id="signupEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+        <label for="signupPassword">Password</label><input id="signupPassword" name="password" type="password" autocomplete="new-password" minlength="8" placeholder="At least 8 characters" required>
+        <label class="consent-check"><input id="consentCheck" type="checkbox" required><span>I agree to use only media I own or have permission to use, and not to impersonate or deceive others.</span></label>
+        <button class="btn btn-primary btn-full" type="submit">Create account <span>↗</span></button>
+      </form>
+      <form id="loginForm" hidden>
+        <label for="loginEmail">Email address</label><input id="loginEmail" type="email" autocomplete="email" placeholder="you@example.com" required>
+        <label for="loginPassword">Password</label><input id="loginPassword" type="password" autocomplete="current-password" placeholder="Your password" required>
+        <button class="btn btn-primary btn-full" type="submit">Log in <span>↗</span></button>
+        <button class="text-button" type="button" id="forgotPassword">Forgot password?</button>
+      </form>
+      <p class="form-message" id="authMessage" role="status" aria-live="polite"></p>
+      <small class="modal-footnote">Your account is managed securely by Supabase. Never share your password.</small>
+    </section>
+  </div>
+
+  <section class="app-shell" id="appShell" hidden>
+    <aside class="app-sidebar">
+      <a class="brand" href="#"><span class="brand-mark">R</span><span>realshift<span class="brand-ai">.ai</span></span></a>
+      <div class="sidebar-label">WORKSPACE</div>
+      <button class="side-link active" data-view="overview">▦ <span>Overview</span></button>
+      <button class="side-link" data-view="studio">◉ <span>Live studio</span></button>
+      <button class="side-link" data-view="account">⚙ <span>Account</span></button>
+      <div class="sidebar-bottom"><div class="user-mini"><span class="user-avatar" id="userAvatar">R</span><span><b id="sidebarName">Member</b><small id="sidebarEmail">Signed in</small></span></div><button id="signOut" class="side-link signout">↪ <span>Sign out</span></button></div>
+    </aside>
+    <div class="app-main">
+      <header class="app-top"><div><span class="eyebrow">REALSHIFT WORKSPACE</span><h1 id="viewTitle">Overview</h1></div><span class="account-chip"><i></i> Account active</span></header>
+      <div class="app-view" id="overviewView">
+        <div class="welcome-card"><div><div class="eyebrow">YOUR CREATIVE SPACE</div><h2>Welcome to RealShift.</h2><p>Your workspace is ready. Start by checking your camera and microphone permissions in the studio.</p><button class="btn btn-primary" data-go-view="studio">Open live studio ↗</button></div><div class="welcome-orb">R</div></div>
+        <div class="dashboard-grid"><article class="dash-card"><span class="dash-icon">◉</span><small>VISUAL STUDIO</small><b>Device preview</b><p>Camera access and local preview.</p><span class="status-pill ready">Available</span></article><article class="dash-card"><span class="dash-icon">∿</span><small>VOICE TOOLS</small><b>Voice engine</b><p>Real-time voice AI connection.</p><span class="status-pill planned">Not connected</span></article><article class="dash-card"><span class="dash-icon">⌘</span><small>CALL INTEGRATION</small><b>Desktop companion</b><p>Virtual camera and microphone routing.</p><span class="status-pill planned">In roadmap</span></article></div>
+      </div>
+      <div class="app-view" id="studioView" hidden>
+        <div class="studio-work-card"><div class="work-card-head"><div><div class="eyebrow">DEVICE CHECK</div><h2>Live studio</h2><p>Preview your camera locally. No AI transformation is applied in this release.</p></div><span class="status-pill ready" id="cameraState">Camera stopped</span></div><div class="camera-stage"><video id="cameraVideo" autoplay playsinline muted></video><div id="cameraPlaceholder"><span>◉</span><b>Your camera preview</b><small>Allow camera access when your browser asks.</small></div></div><div class="camera-actions"><button class="btn btn-primary" id="startCamera">Start camera</button><button class="btn btn-outline" id="stopCamera" disabled>Stop camera</button></div><p class="form-message" id="cameraMessage" role="status"></p><div class="notice"><b>AI processing is not connected yet.</b> Face, body and voice engines will be integrated and tested as separate services. This preview does not alter your appearance or voice.</div></div>
+      </div>
+      <div class="app-view" id="accountView" hidden><div class="settings-card"><div class="eyebrow">ACCOUNT SETTINGS</div><h2>Your profile</h2><p>Account details provided by your sign-in session.</p><div class="profile-row"><span>Name</span><b id="profileName">—</b></div><div class="profile-row"><span>Email</span><b id="profileEmail">—</b></div><div class="profile-row"><span>Authentication</span><b>Supabase Auth</b></div><button class="btn btn-outline" id="accountSignOut">Sign out</button></div></div>
+    </div>
+  </section>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
